@@ -2,9 +2,11 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "enabledManagers": ["npm"],
+  "ignorePaths": ["db-*/**"],
   "prHourlyLimit": 0,
   "prConcurrentLimit": 0,
-  "rangeStrategy": "bump",
+  "rangeStrategy": "update-lockfile",
+  "lockFileMaintenance": { "enabled": true, "schedule": ["at any time"] },
   "dependencyDashboard": true,
   "packageRules": [
     { "matchDepNames": ["pnpm"], "enabled": false }
