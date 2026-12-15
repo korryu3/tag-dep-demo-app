@@ -1,0 +1,49 @@
+name: lib-update
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dispatch: run ci.yml by workflow_dispatch / none: do nothing / status: install here and write a commit status"
+        type: choice
+        options: [dispatch, none, status]
+        default: dispatch
+      branch:
+        type: string
+        default: lib-update
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+  statuses: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ inputs.branch }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm update tag-dep-demo-lib
+      - id: diff
+        run: |
+          git status --short
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add -A
+          git commit -m "chore: update tag-dep-demo-lib (lockfile only)"
+          git push -f origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "chore: update tag-dep-demo-lib ($BRANCH, mode=${{ inputs.mode }})" --body "Opened by lib-update with GITHUB_TOKEN. mode=${{ inputs.mode }}" || echo "PR already exists"
+      - if: steps.diff.outputs.changed == 'true' && inputs.mode == 'dispatch'
+        run: gh workflow run ci.yml --ref "$BRANCH"
+      - if: steps.diff.outputs.changed == 'true' && inputs.mode == 'status'
+        run: |
+          pnpm install --frozen-lockfile
+          gh api "repos/${{ github.repository }}/statuses/$(git rev-parse HEAD)" -f state=success -f context=install -f description="frozen-lockfile install passed in lib-update"
