@@ -1,6 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "rangeStrategy": "update-lockfile",
-  "dependencyDashboard": true
+  "enabledManagers": ["npm"],
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0,
+  "rangeStrategy": "bump",
+  "dependencyDashboard": true,
+  "packageRules": [
+    { "matchDepNames": ["pnpm"], "enabled": false }
+  ]
 }
