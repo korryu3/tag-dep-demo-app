@@ -9,15 +9,15 @@ importers:
   .:
     dependencies:
       tag-dep-demo-lib:
-        specifier: github:korryu3/tag-dep-demo-lib#semver:^0.2.0
-        version: https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/9e9edd35df30f3cd311669c83c7a0bca5548ada5
+        specifier: github:korryu3/tag-dep-demo-lib#semver:^0.2.1
+        version: https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/1926139e724bfd10008e4ee770cddb70e5b2a2a9
 
 packages:
 
-  tag-dep-demo-lib@https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/9e9edd35df30f3cd311669c83c7a0bca5548ada5:
-    resolution: {gitHosted: true, integrity: sha512-Fr6/MeixG7Ol6dKqmmJb1XS43jsIyaoahghLUo/votTB6Idt1rLEHRdWQw7ehnfbs65ncKtAdi0kmF1BqRF7aw==, tarball: https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/9e9edd35df30f3cd311669c83c7a0bca5548ada5}
-    version: 0.2.0
+  tag-dep-demo-lib@https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/1926139e724bfd10008e4ee770cddb70e5b2a2a9:
+    resolution: {gitHosted: true, integrity: sha512-UHFk1+uHBf7HmWjUZ3WtNsanW0RwECHH0hsqQmEvU8Z2qmzVog10bBNUuDKERbyCNqKVrqzAziTjfVOzOrbuSw==, tarball: https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/1926139e724bfd10008e4ee770cddb70e5b2a2a9}
+    version: 0.2.1
 
 snapshots:
 
-  tag-dep-demo-lib@https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/9e9edd35df30f3cd311669c83c7a0bca5548ada5: {}
+  tag-dep-demo-lib@https://codeload.github.com/korryu3/tag-dep-demo-lib/tar.gz/1926139e724bfd10008e4ee770cddb70e5b2a2a9: {}
