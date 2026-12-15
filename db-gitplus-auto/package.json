@@ -1,0 +1,8 @@
+{
+  "name": "db-gitplus-auto",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "dependencies": {
+    "tag-dep-demo-lib": "git+https://github.com/korryu3/tag-dep-demo-lib.git#semver:^0.2.0"
+  }
+}

@@ -1,0 +1,37 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+  - package-ecosystem: npm
+    directory: /db-control-registry
+    schedule:
+      interval: daily
+  - package-ecosystem: npm
+    directory: /db-github-auto
+    schedule:
+      interval: daily
+  - package-ecosystem: npm
+    directory: /db-github-increase
+    schedule:
+      interval: daily
+    versioning-strategy: increase
+  - package-ecosystem: npm
+    directory: /db-github-lockfile-only
+    schedule:
+      interval: daily
+    versioning-strategy: lockfile-only
+  - package-ecosystem: npm
+    directory: /db-github-widen
+    schedule:
+      interval: daily
+    versioning-strategy: widen
+  - package-ecosystem: npm
+    directory: /db-gitplus-auto
+    schedule:
+      interval: daily
+  - package-ecosystem: npm
+    directory: /db-pinned-tag-auto
+    schedule:
+      interval: daily
