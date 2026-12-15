@@ -74,3 +74,16 @@ updates:
     ignore:
       - dependency-name: tag-dep-demo-lib
         update-types: ["version-update:semver-major"]
+  - package-ecosystem: npm
+    directory: /db-pnpm12-v1-lockfile-only
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    versioning-strategy: lockfile-only
+  - package-ecosystem: npm
+    directory: /db-pnpm12-v1-auto
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
