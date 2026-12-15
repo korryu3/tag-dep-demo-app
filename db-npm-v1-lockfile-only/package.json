@@ -1,0 +1,7 @@
+{
+  "name": "db-npm-v1-lockfile-only",
+  "private": true,
+  "dependencies": {
+    "tag-dep-demo-lib": "github:korryu3/tag-dep-demo-lib#semver:^1.0.0"
+  }
+}

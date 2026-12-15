@@ -1,0 +1,8 @@
+{
+  "name": "db-yarn4-v1-lockfile-only",
+  "private": true,
+  "packageManager": "yarn@4.9.2",
+  "dependencies": {
+    "tag-dep-demo-lib": "github:korryu3/tag-dep-demo-lib#semver:^1.0.0"
+  }
+}
