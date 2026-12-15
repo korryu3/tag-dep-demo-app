@@ -87,3 +87,10 @@ updates:
       interval: daily
     cooldown:
       default-days: 0
+  - package-ecosystem: npm
+    directory: /db-control-registry-lockfile-only
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    versioning-strategy: lockfile-only
