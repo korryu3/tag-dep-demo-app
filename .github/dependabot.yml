@@ -4,34 +4,50 @@ updates:
     directory: /
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
   - package-ecosystem: npm
     directory: /db-control-registry
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
   - package-ecosystem: npm
     directory: /db-github-auto
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
   - package-ecosystem: npm
     directory: /db-github-increase
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
     versioning-strategy: increase
   - package-ecosystem: npm
     directory: /db-github-lockfile-only
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
     versioning-strategy: lockfile-only
   - package-ecosystem: npm
     directory: /db-github-widen
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
     versioning-strategy: widen
   - package-ecosystem: npm
     directory: /db-gitplus-auto
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
   - package-ecosystem: npm
     directory: /db-pinned-tag-auto
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
