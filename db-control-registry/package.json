@@ -3,6 +3,6 @@
   "private": true,
   "packageManager": "pnpm@10.34.10",
   "dependencies": {
-    "ms": "^2.0.0"
+    "ms": "^2.1.3"
   }
 }
