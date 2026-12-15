@@ -51,3 +51,26 @@ updates:
       interval: daily
     cooldown:
       default-days: 0
+  - package-ecosystem: npm
+    directory: /db-v1-lockfile-only
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    versioning-strategy: lockfile-only
+  - package-ecosystem: npm
+    directory: /db-v1-auto
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+  - package-ecosystem: npm
+    directory: /db-github-lockfile-only-ignore-major
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 0
+    versioning-strategy: lockfile-only
+    ignore:
+      - dependency-name: tag-dep-demo-lib
+        update-types: ["version-update:semver-major"]
