@@ -1,0 +1,8 @@
+{
+  "name": "db-yarn1-private",
+  "private": true,
+  "packageManager": "yarn@1.22.22",
+  "dependencies": {
+    "tag-dep-demo-lib-private": "github:korryu3/tag-dep-demo-lib-private#semver:^1.0.0"
+  }
+}
