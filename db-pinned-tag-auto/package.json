@@ -1,8 +1,0 @@
-{
-  "name": "db-pinned-tag-auto",
-  "private": true,
-  "packageManager": "pnpm@10.34.10",
-  "dependencies": {
-    "tag-dep-demo-lib": "github:korryu3/tag-dep-demo-lib#v0.2.0"
-  }
-}

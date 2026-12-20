@@ -1,8 +1,0 @@
-{
-  "name": "db-v1-lockfile-only",
-  "private": true,
-  "packageManager": "pnpm@10.34.10",
-  "dependencies": {
-    "tag-dep-demo-lib": "github:korryu3/tag-dep-demo-lib#semver:^1.0.0"
-  }
-}

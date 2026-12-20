@@ -1,7 +1,0 @@
-{
-  "name": "db-npm-private",
-  "private": true,
-  "dependencies": {
-    "tag-dep-demo-lib-private": "github:korryu3/tag-dep-demo-lib-private#semver:^1.0.0"
-  }
-}

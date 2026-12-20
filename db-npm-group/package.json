@@ -1,8 +1,0 @@
-{
-  "name": "db-npm-group",
-  "private": true,
-  "dependencies": {
-    "ms": "^2.1.1",
-    "tag-dep-demo-lib": "github:korryu3/tag-dep-demo-lib#semver:^1.0.0"
-  }
-}
